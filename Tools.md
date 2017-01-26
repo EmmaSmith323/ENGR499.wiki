@@ -22,4 +22,4 @@ to make it an executable
 6. run the executable by typing
 `./<the name of .run file>`
 in Terminal
-choose a standard install once prompt
+7. choose a standard install once prompt
