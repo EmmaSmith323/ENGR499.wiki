@@ -14,3 +14,9 @@ or
 ### Instruction:
 1. go to [Nvidia.com](https://developer.nvidia.com/embedded/jetpack)
 2. login to Nvidia Developer Site
+3. download JetPack and put it in your Ubuntu
+4. go to the folder where you have it stored (via Terminal)
+5. type
+`chmod +x <the name of .run file>`
+to make it an executable
+6. choose a standard install once prompt
