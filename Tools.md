@@ -1,6 +1,6 @@
 # Ubuntu Image:
 Install a clean Ubuntu 14.04 LTS to your VM
-## Instruction:
+### Instruction:
 1. go to [Ubuntu.com](https://www.ubuntu.com/download/alternative-downloads)
 2. scroll down to BitTorrent section
 3. download Ubuntu 14.04.5 LTS
@@ -11,6 +11,6 @@ or
 
 # JetPack
 
-## Instruction:
+### Instruction:
 1. go to [Nvidia.com](https://developer.nvidia.com/embedded/jetpack)
 2. login to Nvidia Developer Site
