@@ -9,11 +9,10 @@ Welcome to the ENGR499 wiki!
 [Jetson technical manual](http://developer.download.nvidia.com/assets/embedded/secure/jetson/TX1/docs/Tegra_X1_TRM_DP07225001_v1.1p.pdf?autho=1485387186_810ce0ed2aa4b6b826bfa2f4c1ebd68b&file=Tegra_X1_TRM_DP07225001_v1.1p.pdf)
 
 [Developer kit carrier board spec](http://developer.download.nvidia.com/assets/embedded/secure/jetson/TX1/docs/JetsonTX1_Developer_Kit_Carrier_Board_Specification.pdf?autho=1485386390_5d62c6535db3f4909331f55ff77875b0&file=JetsonTX1_Developer_Kit_Carrier_Board_Specification.pdf)
-(URL doesn't work)
+**(URL doesn't work)**
 
 [GPIO pinouts](http://www.jetsonhacks.com/nvidia-jetson-tx1-j21-header-pinout/)
 
-### Official Wiki for Jetson TX1
-see [Jetson TX1](http://elinux.org/Jetson_TX1)
+[Official Wiki for Jetson TX1](http://elinux.org/Jetson_TX1)
 
 ![Jetson_TX1_Block_Diagram_Module](http://elinux.org/images/b/bf/Jetson_TX1_Block_Diagram_Module.png)
