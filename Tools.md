@@ -19,4 +19,7 @@ or
 5. type
 `chmod +x <the name of .run file>`
 to make it an executable
-6. choose a standard install once prompt
+6. run the executable by typing
+`./<the name of .run file>`
+in Terminal
+choose a standard install once prompt
