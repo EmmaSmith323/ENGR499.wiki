@@ -9,7 +9,7 @@ or
 
 * [Download torrent](http://releases.ubuntu.com/14.04/ubuntu-14.04.5-desktop-amd64.iso.torrent?_ga=1.23011131.1618122797.1485417577)
 
-# JetPack
+# JetPack for L4T
 
 ### Instruction:
 1. go to [Nvidia.com](https://developer.nvidia.com/embedded/jetpack)
