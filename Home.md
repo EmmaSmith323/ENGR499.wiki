@@ -16,3 +16,5 @@ Welcome to the ENGR499 wiki!
 [Official Wiki for Jetson TX1](http://elinux.org/Jetson_TX1)
 
 ![Jetson_TX1_Block_Diagram_Module](http://elinux.org/images/b/bf/Jetson_TX1_Block_Diagram_Module.png)
+
+[Bluetooth programming in C with BlueZ](http://people.csail.mit.edu/albert/bluez-intro/c404.html)
