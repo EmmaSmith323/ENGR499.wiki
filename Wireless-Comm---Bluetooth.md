@@ -1,6 +1,7 @@
 Useful link  
 [Intro to bluetooth](http://people.csail.mit.edu/albert/bluez-intro/)  
-[Bluetooth programming in C with BlueZ](http://people.csail.mit.edu/albert/bluez-intro/c404.html)
+[Bluetooth programming in C with BlueZ](http://people.csail.mit.edu/albert/bluez-intro/c404.html)  
+[Bluetooth C Programming Quick Start](http://docs.cubieboard.org/tutorials/common/development/bluez_programming)
 
 From forums  
 [linux Bluetooth programming in c/c++](http://stackoverflow.com/questions/11408609/linux-bluetooth-programming-in-c)  
