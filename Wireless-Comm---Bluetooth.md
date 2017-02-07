@@ -11,4 +11,5 @@ From forums
 `<compiler name> -lbluetooth -<other flags> <dependency name> -o <executable name>`
 
 #Environment
+[Installing VMware Tools in an Ubuntu virtual machine](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1022525)  
 [VMware Shared folder tutorial](http://theholmesoffice.com/how-to-share-folders-between-windows-and-ubuntu-using-vmware-player/)
