@@ -9,3 +9,6 @@ From forums
 
 #Compile Instruction:
 `<compiler name> -lbluetooth -<other flags> <dependency name> -o <executable name>`
+
+#Environment
+[VMware Shared folder tutorial](http://theholmesoffice.com/how-to-share-folders-between-windows-and-ubuntu-using-vmware-player/)
