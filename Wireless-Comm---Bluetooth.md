@@ -8,7 +8,9 @@ From forums
 [bluetooth serial port on Linux](http://unix.stackexchange.com/questions/92255/how-do-i-connect-and-send-data-to-a-bluetooth-serial-port-on-linux)
 
 #Compile Instruction:
-`<compiler name> -lbluetooth -<other flags> <dependency name> -o <executable name>`
+`<compiler name> -<other flags> <dependency name> -o <executable name> -lbluetooth`  
+e.g.
+'gcc -g -Wall file.c -o file -lbluetooth'
 
 #Environment
 [Installing VMware Tools in an Ubuntu virtual machine](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1022525)  
