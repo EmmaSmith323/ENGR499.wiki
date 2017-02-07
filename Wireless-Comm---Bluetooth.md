@@ -10,7 +10,7 @@ From forums
 #Compile Instruction:
 `<compiler name> -<other flags> <dependency name> -o <executable name> -lbluetooth`  
 e.g.
-'gcc -g -Wall file.c -o file -lbluetooth'
+`gcc -g -Wall file.c -o file -lbluetooth`
 
 #Environment
 [Installing VMware Tools in an Ubuntu virtual machine](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1022525)  
