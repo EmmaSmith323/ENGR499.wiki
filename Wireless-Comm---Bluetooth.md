@@ -14,3 +14,6 @@ e.g. `gcc -g -Wall file.c -o file -lbluetooth`
 #Environment
 [Installing VMware Tools in an Ubuntu virtual machine](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1022525)  
 [VMware Shared folder tutorial](http://theholmesoffice.com/how-to-share-folders-between-windows-and-ubuntu-using-vmware-player/)
+
+##Check VMware Tools Version  
+type `vmware-toolbox-cmd -v` in terminal
