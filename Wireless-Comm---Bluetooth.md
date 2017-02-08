@@ -8,7 +8,7 @@
 [bluetooth serial port on Linux](http://unix.stackexchange.com/questions/92255/how-do-i-connect-and-send-data-to-a-bluetooth-serial-port-on-linux)
 
 #Environment
-##Dev  
+##Development  
 ###Compile Instruction  
 `<compiler name> -<other flags> <dependency name> -o <executable name> -lbluetooth`  
 e.g. `gcc -g -Wall file.c -o file -lbluetooth`
