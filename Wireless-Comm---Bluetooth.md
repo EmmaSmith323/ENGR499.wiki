@@ -11,16 +11,17 @@
 ###Library  
 [bluetooth/bluetooth.h library](http://stackoverflow.com/questions/23436909/where-is-the-bluetooth-bluetooth-h-located-in-linux)  
 
-###VMware
+###VMware  
 [Installing VMware Tools in an Ubuntu virtual machine](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1022525)  
 [VMware Shared folder tutorial](http://theholmesoffice.com/how-to-share-folders-between-windows-and-ubuntu-using-vmware-player/)  
 
-##Compile Instruction:
+###Compile Instruction  
 `<compiler name> -<other flags> <dependency name> -o <executable name> -lbluetooth`  
 e.g. `gcc -g -Wall file.c -o file -lbluetooth`
 
-##Managing User and Group
-[How to manage users and groups?](http://askubuntu.com/questions/66718/how-to-manage-users-and-groups)
-
-##Check VMware Tools Version  
+###Check VMware Tools Version  
 type `vmware-toolbox-cmd -v` in terminal
+
+##Linux
+###Managing User and Group
+[How to manage users and groups?](http://askubuntu.com/questions/66718/how-to-manage-users-and-groups)
