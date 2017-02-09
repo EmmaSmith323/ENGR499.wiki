@@ -14,6 +14,7 @@
 e.g. `gcc -g -Wall file.c -o file -lbluetooth`
 
 ###Library  
+install the library: `sudo apt-get install libbluetooth-dev`  
 [bluetooth/bluetooth.h library](http://stackoverflow.com/questions/23436909/where-is-the-bluetooth-bluetooth-h-located-in-linux)  
 
 ##VMware  
