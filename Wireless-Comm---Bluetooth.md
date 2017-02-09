@@ -11,10 +11,15 @@
 ##Development  
 ###Compile Instruction  
 `<compiler name> -<other flags> <dependency name> -o <executable name> -lbluetooth`  
-e.g. `gcc -g -Wall file.c -o file -lbluetooth`
+e.g. `gcc -g -Wall file.c -o file -lbluetooth`  
 
 ###Library  
 install the library: `sudo apt-get install libbluetooth-dev`  
+
+###Controlling Bluetooth
+Unblock and Block Bluetooth:  
+`rfkill unblock bluetooth' - to start bluetooth  
+`rfkill block bluetooth` - to stop bluetooth  
 
 ##VMware  
 [Installing VMware Tools in an Ubuntu virtual machine](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1022525)  
