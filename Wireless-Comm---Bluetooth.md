@@ -18,7 +18,7 @@ install the library: `sudo apt-get install libbluetooth-dev`
 
 ###Controlling Bluetooth
 Unblock and Block Bluetooth:  
-`rfkill unblock bluetooth' - to start bluetooth  
+`rfkill unblock bluetooth` - to start bluetooth  
 `rfkill block bluetooth` - to stop bluetooth  
 
 ##VMware  
