@@ -1,7 +1,8 @@
 ###Useful link  
 [Intro to bluetooth](http://people.csail.mit.edu/albert/bluez-intro/)  
 [Bluetooth programming in C with BlueZ](http://people.csail.mit.edu/albert/bluez-intro/c404.html)  
-[Bluetooth Setup](https://help.ubuntu.com/community/BluetoothSetup)
+[Bluetooth Setup](https://help.ubuntu.com/community/BluetoothSetup)  
+[Socket()](http://www.linuxhowtos.org/manpages/2/socket.htm)
 
 ###From forums  
 [linux Bluetooth programming in c/c++](http://stackoverflow.com/questions/11408609/linux-bluetooth-programming-in-c)  
