@@ -9,7 +9,7 @@ hcitool dev | grep -o "[[:xdigit:]:]\{11,17\}"
 [Intro to bluetooth](http://people.csail.mit.edu/albert/bluez-intro/)  
 [Bluetooth programming in C with BlueZ](http://people.csail.mit.edu/albert/bluez-intro/c404.html)  
 [Bluetooth Setup](https://help.ubuntu.com/community/BluetoothSetup)  
-[Socket()](http://www.linuxhowtos.org/manpages/2/socket.htm)
+[Socket()](http://www.linuxhowtos.org/manpages/2/socket.htm)  
 [shell script tutorial](http://linuxcommand.org/wss0010.php)
 
 ### From forums  
