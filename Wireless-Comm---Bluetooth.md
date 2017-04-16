@@ -1,3 +1,4 @@
+`chmod 755 <script name>`
 `hcitool dev | grep -o "[[:xdigit:]:]\{11,17\}"`
 
 ### Useful link  
@@ -5,6 +6,7 @@
 [Bluetooth programming in C with BlueZ](http://people.csail.mit.edu/albert/bluez-intro/c404.html)  
 [Bluetooth Setup](https://help.ubuntu.com/community/BluetoothSetup)  
 [Socket()](http://www.linuxhowtos.org/manpages/2/socket.htm)
+[shell script tutorial](http://linuxcommand.org/wss0010.php)
 
 ### From forums  
 [linux Bluetooth programming in c/c++](http://stackoverflow.com/questions/11408609/linux-bluetooth-programming-in-c)  
