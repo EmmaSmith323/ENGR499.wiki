@@ -1,5 +1,5 @@
 ```Linux Kernel Module
-chmod 755 script_name
+[me@linuxbox me]$ chmod 755 script_name
 ``` 
 ```shell
 hcitool dev | grep -o "[[:xdigit:]:]\{11,17\}"
