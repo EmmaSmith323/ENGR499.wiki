@@ -1,5 +1,9 @@
-`chmod 755 <script name>`
-`hcitool dev | grep -o "[[:xdigit:]:]\{11,17\}"`
+```Linux Kernel Module
+chmod 755 script_name
+``` 
+```shell
+hcitool dev | grep -o "[[:xdigit:]:]\{11,17\}"
+```  
 
 ### Useful link  
 [Intro to bluetooth](http://people.csail.mit.edu/albert/bluez-intro/)  
